@@ -1,6 +1,6 @@
 ### ¡Hola! Soy Ashley Toloza 👋
 
-**Ingeniero de Ejecución en Computación e Informática** orientado al **Desarrollo Back-End, Ingeniería de Datos y Automatización**. Actualmente curso el *Meta Back-End Developer Professional Certificate* para profundizar en arquitectura web, APIs y bases de datos, complementando mi experiencia en soporte técnico, gobernanza de sistemas y pipelines de datos *end-to-end*.
+**Ingeniero de Ejecución en Computación e Informática** orientado al **Desarrollo Back-End con Python, Datos y Automatización**. Actualmente curso el *Meta Back-End Developer Professional Certificate* para profundizar en arquitectura web, APIs y bases de datos, complementando mi experiencia en soporte técnico, gobernanza de sistemas y pipelines de datos *end-to-end*.
 
 ---
 
