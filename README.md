@@ -1,16 +1,28 @@
-## Hi there 👋
+### ¡Hola! Soy Ashley Toloza 👋
 
-<!--
-**ashley-toloza/ashley-toloza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrolladora **Back-End en formación** (cursando el *Meta Back-End Developer Professional Certificate*) con base en **Ingeniería y Análisis de Datos**. Me enfoco en construir soluciones prácticas en Python, APIs y automatización de procesos que resuelven problemas reales.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Stack Técnico
+
+![Python](https://shields.io)
+![Flask](https://shields.io)
+![SQL](https://shields.io)
+![Pandas](https://shields.io)
+![Git](https://shields.io)
+![JavaScript](https://shields.io)
+
+---
+
+#### 🚀 En qué estoy trabajando actualmente
+
+* 🎙️ **[Coursera Realtime AI Dubbing](https://github.com):** Motor cliente-servidor con Flask, `asyncio` y `edge-tts` para doblar clases de video en tiempo real con latencia de ~1.5s.
+* 🌋 **[Pipeline Sismos Chile](https://github.com):** Ingesta y procesamiento automatizado de datos sísmicos en Python.
+* 💳 **[Pipeline Análisis de Pagos](https://github.com):** Flujo de limpieza, transformación y análisis de transacciones.
+
+---
+
+#### 📫 Contacto
+* 📍 Santiago, Chile
+* 💼 [LinkedIn](https://linkedin.com) *(reemplaza con tu enlace real de LinkedIn)*
