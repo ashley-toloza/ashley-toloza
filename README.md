@@ -36,5 +36,5 @@
 #### 📫 Contacto
 
 * 📍 Santiago, Chile
-* 💼 [LinkedIn](https://linkedin.com)
+* 💼 [LinkedIn](https://www.linkedin.com/in/ashleytoloza/)
 * 📧 ashley.toloza1@gmail.com
