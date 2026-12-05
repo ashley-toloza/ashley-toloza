@@ -1,28 +1,40 @@
 ### ¡Hola! Soy Ashley Toloza 👋
 
-Desarrolladora **Back-End en formación** (cursando el *Meta Back-End Developer Professional Certificate*) con base en **Ingeniería y Análisis de Datos**. Me enfoco en construir soluciones prácticas en Python, APIs y automatización de procesos que resuelven problemas reales.
+**Ingeniero de Ejecución en Computación e Informática** orientado al **Desarrollo Back-End, Ingeniería de Datos y Automatización**. Actualmente curso el *Meta Back-End Developer Professional Certificate* para profundizar en arquitectura web, APIs y bases de datos, complementando mi experiencia en soporte técnico, gobernanza de sistemas y pipelines de datos *end-to-end*.
 
 ---
 
 #### 🛠️ Stack Técnico
 
+**Lenguajes y Back-End**
 ![Python](https://shields.io)
 ![Flask](https://shields.io)
-![SQL](https://shields.io)
-![Pandas](https://shields.io)
-![Git](https://shields.io)
 ![JavaScript](https://shields.io)
+
+**Bases de Datos y Procesamiento**
+![SQL](https://shields.io)
+![SQLite](https://shields.io)
+![Pandas](https://shields.io)
+
+**Automatización, Despliegue y Visualización**
+![Git](https://shields.io)
+![GitHub Actions](https://shields.io)
+![Streamlit](https://shields.io)
+![Power BI](https://shields.io)
 
 ---
 
-#### 🚀 En qué estoy trabajando actualmente
+#### 🚀 Proyectos Destacados
 
-* 🎙️ **[Coursera Realtime AI Dubbing](https://github.com):** Motor cliente-servidor con Flask, `asyncio` y `edge-tts` para doblar clases de video en tiempo real con latencia de ~1.5s.
-* 🌋 **[Pipeline Sismos Chile](https://github.com):** Ingesta y procesamiento automatizado de datos sísmicos en Python.
-* 💳 **[Pipeline Análisis de Pagos](https://github.com):** Flujo de limpieza, transformación y análisis de transacciones.
+* 🎙️ **[Coursera Realtime AI Dubbing](https://github.com):** Arquitectura cliente-servidor en Python (`Flask`, `asyncio`, `edge-tts`) y JavaScript para doblaje neuronal en tiempo real con *streaming* progresivo (~1.5s de latencia inicial).
+* 🌋 **[Pipeline ETL Automatizado y Dashboard Sísmico de Chile](https://github.com):** Ingesta y enriquecimiento de +4.000 registros sísmicos almacenados en SQLite, orquestados diariamente con GitHub Actions y desplegados en Streamlit Cloud.
+* 🛡️ **[Análisis Operacional de SLA y Gobernanza de TI](https://github.com):** Pipeline ETL en Python y SQLite integrado con Power BI (DAX) para auditar riesgos de cuentas y cumplimiento de ANS.
+* 💳 **[Pipeline Análisis de Pagos](https://github.com):** Flujo de limpieza, transformación y análisis de datos transaccionales en Python.
 
 ---
 
 #### 📫 Contacto
+
 * 📍 Santiago, Chile
-* 💼 [LinkedIn](https://linkedin.com) *(reemplaza con tu enlace real de LinkedIn)*
+* 💼 [LinkedIn](https://linkedin.com)
+* 📧 ashley.toloza1@gmail.com
