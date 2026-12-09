@@ -1,23 +1,22 @@
 ### ¡Hola! Soy Ashley Toloza 👋
 
-**Ingeniero de Ejecución en Computación e Informática** orientado al **Desarrollo Back-End con Python, Datos y Automatización**. Actualmente curso el *Meta Back-End Developer Professional Certificate* para profundizar en arquitectura web, APIs y bases de datos, complementando mi experiencia en soporte técnico, gobernanza de sistemas y pipelines de datos *end-to-end*.
+**Ingeniero de Ejecución en Computación e Informática** especializado en **Desarrollo Back-End con Python** y arquitectura de APIs REST. Actualmente profundizo en ingeniería web a través del *Meta Back-End Developer Professional Certificate* y *Mastering REST APIs with FastAPI*, complementando mi formación en Ingeniería de Datos y mi sólida experiencia previa en soporte técnico y gestión de sistemas.
 
 ---
 
 #### 🛠️ Stack Técnico
 
-* **Lenguajes y Back-End:** `Python` · `Flask` · `JavaScript` · `APIs REST` · `Programación Asíncrona (asyncio)`
-* **Bases de Datos y Datos:** `SQL` · `SQLite` · `Pandas` · `ETL` · `Análisis y Modelado de Datos`
-* **Automatización y Despliegue:** `Git` · `GitHub Actions (CI/CD)` · `Streamlit Cloud` · `Power BI (DAX)`
-
+* **Lenguajes y Back-End:** `Python` · `FastAPI` · `Flask` · `APIs REST` · `Pydantic` · `Programación Asíncrona (asyncio)` · `JavaScript`
+* **Bases de Datos y ORM:** `PostgreSQL` · `SQLAlchemy` · `SQL` · `SQLite` · `Modelado Relacional`
+* **Seguridad, Testing y Despliegue:** `Autenticación JWT / OAuth2` · `pytest` · `Git` · `GitHub Actions (CI/CD)` · `Render`
 
 ---
 
 #### 🚀 Proyectos Destacados
 
-* 🎙️ **[Coursera Realtime AI Dubbing](https://github.com/ashley-toloza/coursera-realtime-ai-dubbing):** Arquitectura cliente-servidor en Python (`Flask`, `asyncio`, `edge-tts`) y JavaScript para doblaje neuronal en tiempo real con *streaming* progresivo (~1.5s de latencia inicial).
-* 🌋 **[Pipeline ETL Automatizado y Dashboard Sísmico de Chile](https://github.com/ashley-toloza/pipeline_sismos_chile):** Ingesta y enriquecimiento de +4.000 registros sísmicos almacenados en SQLite, orquestados diariamente con GitHub Actions y desplegados en Streamlit Cloud.
-* 💳 **[Pipeline Análisis de Pagos](https://github.com/ashley-toloza/pipeline-analisis-pagos):** Flujo de limpieza, transformación y análisis de datos transaccionales en Python.
+* 🎯 **[Tracker de Postulaciones TI y Banco de Estudio](https://github.com/ashley-toloza/tracker-postulaciones-ti):** Aplicación full-stack y API REST en producción (`FastAPI`, `SQLAlchemy 2.0`, `PostgreSQL`) con autenticación JWT, control de roles (RBAC), métricas de embudo, banco de preguntas (N:M), pruebas con `pytest` y CI/CD desplegado en **Render**. ([Demo en vivo]([https://onrender.com](https://tracker-postulaciones-ti.onrender.com/)))
+* 🖥️ **[Gestor de Inventario y Mantenimiento TI](https://github.com/ashley-toloza/gestor-inventario-ti):** API REST modular (`FastAPI`, `SQLAlchemy`, `SQLite`) para administración de activos e historial de incidencias (1:N), con validación de integridad referencial (HTTP 409), paginación, logging rotativo y pruebas de integración con `pytest`.
+* 🎙️ **[Coursera Realtime AI Dubbing](https://github.com/ashley-toloza/coursera-realtime-ai-dubbing):** Arquitectura cliente-servidor en Python (`Flask`, `asyncio`, `edge-tts`) y JavaScript para doblaje neuronal en tiempo real con *streaming* progresivo en memoria (~1.5s de latencia inicial).
 
 ---
 
