@@ -14,7 +14,7 @@
 
 #### 🚀 Proyectos Destacados
 
-* 🎯 **[Tracker de Postulaciones TI y Banco de Estudio](https://github.com/ashley-toloza/tracker-postulaciones-ti):** Aplicación full-stack y API REST en producción (`FastAPI`, `SQLAlchemy 2.0`, `PostgreSQL`) con autenticación JWT, control de roles (RBAC), métricas de embudo, banco de preguntas (N:M), pruebas con `pytest` y CI/CD desplegado en **Render**. ([Demo en vivo]([https://onrender.com](https://tracker-postulaciones-ti.onrender.com/)))
+* 🎯 **[Tracker de Postulaciones TI y Banco de Estudio](https://github.com/ashley-toloza/tracker-postulaciones-ti):** Aplicación full-stack y API REST en producción (`FastAPI`, `SQLAlchemy 2.0`, `PostgreSQL`) con autenticación JWT, control de roles (RBAC), métricas de embudo, banco de preguntas (N:M), pruebas con `pytest` y CI/CD desplegado en **Render**. ([Demo en vivo](https://tracker-postulaciones-ti.onrender.com/))
 * 🖥️ **[Gestor de Inventario y Mantenimiento TI](https://github.com/ashley-toloza/gestor-inventario-ti):** API REST modular (`FastAPI`, `SQLAlchemy`, `SQLite`) para administración de activos e historial de incidencias (1:N), con validación de integridad referencial (HTTP 409), paginación, logging rotativo y pruebas de integración con `pytest`.
 * 🎙️ **[Coursera Realtime AI Dubbing](https://github.com/ashley-toloza/coursera-realtime-ai-dubbing):** Arquitectura cliente-servidor en Python (`Flask`, `asyncio`, `edge-tts`) y JavaScript para doblaje neuronal en tiempo real con *streaming* progresivo en memoria (~1.5s de latencia inicial).
 
